@@ -1,1 +1,125 @@
 
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B17"/>
+      <stop offset="50%" stop-color="#11162C"/>
+      <stop offset="100%" stop-color="#080D1C"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="100%" stop-color="#63F7D2"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#263453" stop-opacity=".95"/>
+      <stop offset="100%" stop-color="#11182B" stop-opacity=".8"/>
+    </linearGradient>
+    <radialGradient id="glowCyan">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity=".3"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity=".3"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#526080" stroke-opacity=".13" stroke-width="1"/>
+    </pattern>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <filter id="neonGlow">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="shadow">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <!-- Base -->
+  <rect width="1200" height="420" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="26" fill="url(#grid)"/>
+  <ellipse cx="940" cy="200" rx="320" ry="250" fill="url(#glowPurple)"/>
+  <ellipse cx="270" cy="70" rx="300" ry="230" fill="url(#glowCyan)"/>
+
+  <!-- Decorative stars -->
+  <g fill="#E5F8FF">
+    <circle cx="725" cy="67" r="2" opacity=".8"/>
+    <circle cx="1110" cy="92" r="2" opacity=".7"/>
+    <circle cx="820" cy="340" r="1.5" opacity=".6"/>
+    <circle cx="690" cy="260" r="1.5" opacity=".5"/>
+    <circle cx="1080" cy="340" r="1" opacity=".8"/>
+    <circle cx="1150" cy="220" r="1.5" opacity=".5"/>
+    <circle cx="780" cy="140" r="1" opacity=".7"/>
+    <circle cx="1020" cy="60" r="1.5" opacity=".6"/>
+  </g>
+
+  <!-- Left content -->
+  <g font-family="monospace">
+    <text x="68" y="62" font-size="13" letter-spacing="5" fill="#00F5FF">PORTFOLIO / 2026</text>
+
+    <text x="66" y="150" font-size="62" font-weight="800" letter-spacing="1" fill="#F8FAFC">SRIVALLI</text>
+    <text x="66" y="220" font-size="62" font-weight="800" letter-spacing="1" fill="#F8FAFC">YANDAVA</text>
+
+    <rect x="68" y="244" width="380" height="3" rx="2" fill="url(#cyan)" filter="url(#neonGlow)"/>
+
+    <text x="68" y="281" font-size="19" letter-spacing="2" fill="#C4D2E8">SOFTWARE DEVELOPER</text>
+    <text x="68" y="314" font-size="14" fill="#8494B5">Frontend · Backend · APIs · Database</text>
+
+    <rect x="68" y="344" width="208" height="34" rx="17" fill="#0E1D2C" stroke="#00F5FF" stroke-opacity=".55"/>
+    <circle cx="86" cy="361" r="4" fill="#00F5FF" filter="url(#neonGlow)"/>
+    <text x="101" y="366" font-size="12" letter-spacing="1" fill="#D8F9FF">OPEN TO LEARNING</text>
+  </g>
+
+  <!-- Holographic rings -->
+  <g transform="translate(920 205)" fill="none">
+    <ellipse rx="180" ry="66" stroke="#00F5FF" stroke-width="2" opacity=".75" transform="rotate(-25)"/>
+    <ellipse rx="145" ry="48" stroke="#A855F7" stroke-width="2" opacity=".85" transform="rotate(35)"/>
+    <ellipse rx="112" ry="36" stroke="#D9B8FF" stroke-width="1" opacity=".3" transform="rotate(-55)"/>
+  </g>
+
+  <!-- 3D glass floating cube -->
+  <g transform="translate(920 205)">
+    <!-- soft shadow -->
+    <ellipse cx="0" cy="120" rx="120" ry="28" fill="#6D28D9" opacity=".25" filter="url(#shadow)"/>
+    <!-- top -->
+    <path d="M0 -115 L108 -55 L0 10 L-108 -55 Z" fill="#26385C" stroke="#00F5FF" stroke-width="1.5" stroke-opacity=".85"/>
+    <!-- left face -->
+    <path d="M-108 -55 L0 10 L0 135 L-108 70 Z" fill="url(#glass)" stroke="#8B5CF6" stroke-width="1.5"/>
+    <!-- right face -->
+    <path d="M0 10 L108 -55 L108 70 L0 135 Z" fill="url(#purple)" fill-opacity=".8" stroke="#00F5FF" stroke-opacity=".7" stroke-width="1.5"/>
+    <!-- edge highlights -->
+    <path d="M-108 70 L0 135 L108 70" fill="none" stroke="url(#cyan)" stroke-width="3" filter="url(#neonGlow)"/>
+    <path d="M-70 -55 L0 -15 L70 -55" fill="none" stroke="#00F5FF" stroke-opacity=".4"/>
+    <path d="M-70 0 L0 42 L70 0" fill="none" stroke="#C084FC" stroke-opacity=".5"/>
+    <circle cx="0" cy="10" r="6" fill="#FFFFFF" filter="url(#neonGlow)"/>
+  </g>
+
+  <!-- Floating glass mini panel -->
+  <g transform="translate(1045 95)">
+    <rect width="112" height="54" rx="12" fill="#121A30" stroke="#00F5FF" stroke-opacity=".5"/>
+    <circle cx="17" cy="18" r="4" fill="#00F5FF"/>
+    <circle cx="30" cy="18" r="4" fill="#A855F7"/>
+    <circle cx="43" cy="18" r="4" fill="#5EEAD4"/>
+    <path d="M17 35 H92" stroke="#405274" stroke-width="4" stroke-linecap="round"/>
+    <path d="M17 35 H65" stroke="url(#cyan)" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Floating diamond -->
+  <g transform="translate(1080 300)" filter="url(#neonGlow)">
+    <path d="M0 -30 L28 0 L0 30 L-28 0 Z" fill="#171B38" stroke="#A855F7" stroke-width="2"/>
+    <path d="M0 -30 V30 M-28 0 H28" stroke="#00F5FF" stroke-opacity=".45"/>
+  </g>
+
+  <!-- Outer border -->
+  <rect x="1" y="1" width="1198" height="418" rx="26" fill="none" stroke="url(#cyan)" stroke-opacity=".32" stroke-width="1.5"/>
+</svg>
